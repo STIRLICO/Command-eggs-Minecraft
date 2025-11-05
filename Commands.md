@@ -1,0 +1,2 @@
+#Шаблон
+/give @p slime_spawn_egg[entity_data={id:"minecraft:falling_block",BlockState:{Name:"minecraft:command_block"},TileEntityData:{auto:1b,Command:"summon minecraft:falling_block ~ ~1 ~ {BlockState:{Name:\"minecraft:command_block\"},TileEntityData:{Command:\"ВАША_КОММАНДА\",auto:1b},Passengers:[{id:\"minecraft:falling_block\",BlockState:{Name:\"minecraft:command_block\"},TileEntityData:{Command:\"fill ~ ~ ~ ~ ~-2 ~ air\",auto:1b}}]}"},Time:1},custom_name="Командное яичко",lore=["Это КБЯ делает:"],item_model="command_block"] 1
